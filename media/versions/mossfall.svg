@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="94" viewBox="0 0 640 94" role="img" aria-label="Mossfall">
+  <title>Mossfall</title>
+  <defs>
+    <radialGradient id="veil" cx="11%" cy="64%" r="94%">
+      <stop stop-color="#16462c"/><stop offset=".76" stop-color="#071715"/><stop offset="1" stop-color="#071715"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#a8f4a1" stop-opacity=".28"/><stop offset="1" stop-color="#a8f4a1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="92" rx="11" fill="url(#veil)" stroke="#a8f4a1" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="55" cy="47" r="46" fill="url(#glow)"/>
+  <g stroke="#a8f4a1" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 74 Q50 50 63 23 M54 60 Q48 48 37 45 M54 64 Q64 48 74 52"/>
+    <path d="M54 43 Q43 22 73 15 Q76 35 54 43Z M50 54 Q26 54 25 36 Q49 34 50 54Z M60 56 Q68 31 88 39 Q81 57 60 56Z" fill="#7adb84" fill-opacity=".29"/>
+    <path d="M54 41 L66 25 M49 53 L32 41 M61 55 L79 43" stroke-width="2"/>
+    <path d="M37 57 Q48 72 37 72 Q28 72 37 57Z M75 59 Q82 71 75 71 Q68 71 75 59Z" fill="#b5fbe4" stroke="none"/>
+  </g>
+  <text x="109" y="61" fill="#f0ffe4" font-family="Georgia, 'Times New Roman', serif" font-size="42" letter-spacing="1">Mossfall</text>
+  <g stroke="#a8f4a1" fill="none">
+    <path d="M301 47 H462 C509 47 521 17 548 25 C566 30 551 49 536 40 C516 29 498 25 481 40 Q470 47 462 47" opacity=".67" stroke-width="1.3"/>
+    <path d="M462 47 C509 47 521 77 548 69 C566 64 551 45 536 54 C516 65 498 69 481 54 Q470 47 462 47" opacity=".67" stroke-width="1.3"/>
+    <circle cx="592" cy="47" r="25" stroke-width="1.7" opacity=".75"/>
+    <path d="M582 57 L602 37 M584 37 H602 V55" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#a8f4a1">
+    <path d="M294 47 l7 -4 7 4 -7 4Z M514 36 Q516 46 525 47 Q516 48 514 58 Q512 48 503 47 Q512 46 514 36Z"/>
+    <circle cx="494" cy="47" r="2"/><circle cx="534" cy="47" r="2"/>
+  </g>
+</svg>
