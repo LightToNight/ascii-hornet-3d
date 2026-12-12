@@ -1,0 +1,13 @@
+{
+  "name": "ascii-hornet-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive ASCII wallpaper featuring Hornet",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}
